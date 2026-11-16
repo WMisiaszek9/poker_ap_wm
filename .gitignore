@@ -1,0 +1,11 @@
+build/
+cmake-build-*/
+out/
+*.o
+*.exe
+.vscode/
+.idea/
+*.user
+.env
+*.key
+config.local.*
