@@ -1,0 +1,9 @@
+[project]
+name = "poker-ap-wm"
+version = "0.1.0"
+description = "Texas Hold'em z grafiką w pygame - projekt na ZPO"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

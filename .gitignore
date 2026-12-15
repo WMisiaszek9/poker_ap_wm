@@ -1,11 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Wyniki budowania (PyInstaller)
 build/
-cmake-build-*/
-out/
-*.o
-*.exe
-.vscode/
+dist/
+*.spec
+*.zip
+
+# IDE
 .idea/
-*.user
+.vscode/
+
+# Dane wrażliwe
 .env
 *.key
-config.local.*
